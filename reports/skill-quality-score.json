@@ -1,0 +1,104 @@
+{
+  "results": [
+    {
+      "id": "backend-api-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "backend-concurrency-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "backend-data-access-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "backend-domain-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "backend-integration-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "chief-architect",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "code-reviewer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "data-architect",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "devops-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "documentation-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "frontend-admin-designer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "frontend-admin-developer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "frontend-user-designer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "frontend-user-developer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "performance-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "reliability-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "requirements-analyst",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "security-architect",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "system-architect",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "test-architect",
+      "score": 100,
+      "findings": []
+    }
+  ]
+}

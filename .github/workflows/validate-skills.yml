@@ -1,0 +1,30 @@
+name: Validate skills
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install validation dependencies
+        run: pip install jsonschema
+      - name: Validate skill contracts
+        run: python scripts/validate_skills.py
+      - name: Validate schemas and graph
+        run: python scripts/validate_schemas.py
+      - name: Validate industry standards
+        run: python scripts/validate_industry_standards.py
+      - name: Build machine-readable skill data
+        run: python scripts/build_skill_data.py
+      - name: Score professional skill depth
+        run: python scripts/score_skills.py
+      - name: Score semantic professional quality
+        run: python scripts/score_semantics.py
+      - name: Smoke test semantic skill recommendation
+        run: |
+          python scripts/recommend_skill_path_semantic.py --json "设计一个高并发订单接口，需要权限控制和压测"
+          python scripts/recommend_skill_path_semantic.py --json "实现后台管理系统的批量审批流程"

@@ -1,0 +1,51 @@
+{
+  "query": "实现后台管理系统的批量审批流程",
+  "matched_skills": [
+    "frontend-admin-designer"
+  ],
+  "graph_edges": [
+    {
+      "from": "requirements-analyst",
+      "to": "frontend-admin-designer",
+      "relation": "handoff",
+      "reason": "Operator workflows and permission models drive admin design."
+    },
+    {
+      "from": "frontend-admin-designer",
+      "to": "frontend-admin-developer",
+      "relation": "handoff",
+      "reason": "Admin specifications guide admin implementation."
+    },
+    {
+      "from": "frontend-admin-designer",
+      "to": "security-architect",
+      "relation": "review",
+      "reason": "Permission UX must align with backend authorization."
+    }
+  ],
+  "recommended_path": [
+    "frontend-admin-designer",
+    "frontend-admin-developer",
+    "security-architect"
+  ],
+  "excluded_skills": [
+    "requirements-analyst",
+    "chief-architect",
+    "system-architect",
+    "data-architect",
+    "backend-api-engineer",
+    "backend-domain-engineer",
+    "backend-data-access-engineer",
+    "backend-integration-engineer",
+    "backend-concurrency-engineer",
+    "frontend-user-designer",
+    "frontend-user-developer",
+    "performance-engineer",
+    "reliability-engineer",
+    "devops-engineer",
+    "test-architect",
+    "code-reviewer",
+    "documentation-engineer"
+  ],
+  "confidence": 0.2
+}

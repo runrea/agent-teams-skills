@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-teams-skills/schemas/skill-graph.schema.json",
+  "title": "Agent Team Skill Relationship Graph",
+  "type": "object",
+  "required": ["nodes", "edges", "scenarios"],
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "group", "trigger"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "group": { "enum": ["backend", "frontend-design", "frontend-development", "architecture", "requirements", "quality", "operations", "documentation"] },
+          "trigger": { "type": "string", "pattern": "^Use when .+" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "relation", "reason"],
+        "properties": {
+          "from": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "to": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "relation": { "enum": ["handoff", "review", "support", "conflict-resolution"] },
+          "reason": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "skills"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^SC-[A-Z0-9-]+$" },
+          "name": { "type": "string" },
+          "skills": { "type": "array", "minItems": 2, "items": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,176 @@
+{
+  "results": [
+    {
+      "id": "backend-api-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "OpenAPI / Google API Design Guide"
+      ]
+    },
+    {
+      "id": "backend-concurrency-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Java Concurrency in Practice / SEI"
+      ]
+    },
+    {
+      "id": "backend-data-access-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "DAMA-DMBOK"
+      ]
+    },
+    {
+      "id": "backend-domain-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Domain-Driven Design"
+      ]
+    },
+    {
+      "id": "backend-integration-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Domain-Driven Design",
+        "Enterprise Integration Patterns"
+      ]
+    },
+    {
+      "id": "chief-architect",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO/IEC/IEEE 42010"
+      ]
+    },
+    {
+      "id": "code-reviewer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Google Engineering Practices",
+        "ISO/IEC/IEEE 29119"
+      ]
+    },
+    {
+      "id": "data-architect",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "DAMA-DMBOK"
+      ]
+    },
+    {
+      "id": "devops-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "DORA / ITIL",
+        "Google SRE",
+        "ISO/IEC 27001 / NIST CSF / OWASP SAMM"
+      ]
+    },
+    {
+      "id": "documentation-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Diátaxis / ISO/IEC/IEEE 26512"
+      ]
+    },
+    {
+      "id": "frontend-admin-designer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO 9241 / WCAG",
+        "RBAC / ABAC / ISO 27001"
+      ]
+    },
+    {
+      "id": "frontend-admin-developer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO 9241 / WCAG",
+        "OpenAPI / Google API Design Guide",
+        "RBAC / ABAC / ISO 27001"
+      ]
+    },
+    {
+      "id": "frontend-user-designer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO 9241 / WCAG"
+      ]
+    },
+    {
+      "id": "frontend-user-developer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO 9241 / WCAG",
+        "OpenAPI / Google API Design Guide"
+      ]
+    },
+    {
+      "id": "performance-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO/IEC 25010 / Google SRE"
+      ]
+    },
+    {
+      "id": "reliability-engineer",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "DORA / ITIL",
+        "Enterprise Integration Patterns",
+        "Google SRE",
+        "ISO/IEC 25010 / Google SRE"
+      ]
+    },
+    {
+      "id": "requirements-analyst",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "IEEE 830 / ISO/IEC/IEEE 29148"
+      ]
+    },
+    {
+      "id": "security-architect",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO/IEC 27001 / NIST CSF / OWASP SAMM",
+        "RBAC / ABAC / ISO 27001"
+      ]
+    },
+    {
+      "id": "system-architect",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO/IEC/IEEE 42010"
+      ]
+    },
+    {
+      "id": "test-architect",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ISO/IEC/IEEE 29119"
+      ]
+    }
+  ]
+}
