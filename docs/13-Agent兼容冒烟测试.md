@@ -23,7 +23,7 @@
 
 ```text
 1. 列出已安装技能。
-2. 确认全部 20 个生产技能 ID 均出现。
+2. 确认全部生产技能 ID 均出现，数量以 `python scripts/validate_skills.py` 的当前输出为准。
 3. 提出一个需求问题，预期选择 requirements-analyst。
 4. 提出一个 API 设计问题，预期选择 backend-api-engineer。
 5. 提出一个安全问题，预期选择 security-architect。
@@ -33,18 +33,23 @@
 
 ### 安装
 
-- 将每个技能目录复制或链接到 Claude Code 技能或插件配置根目录。
-- 排除 `skills/_template`。
-- 按当前 Claude Code 技能安装说明操作。
+按官方 Claude Code Skills 规范选择位置：
+
+- 个人技能：`~/.claude/skills/<skill-id>/SKILL.md`
+- 项目技能：项目根目录 `.claude/skills/<skill-id>/SKILL.md`
+- 企业技能：企业托管设置目录中的 `.claude/skills/<skill-id>/SKILL.md`
+
+将完整技能目录复制到所选位置的 `skills/` 下，排除 `skills/_template`。不要只复制 `SKILL.md`。
 
 ### 检查项
 
 ```text
 1. 列出可用技能。
-2. 确认全部 20 个生产技能 ID 均出现。
-3. 提出一个 API 设计问题，预期选择 backend-api-engineer。
-4. 提出一个前台界面问题，预期选择 frontend-user-developer。
-5. 提出一个并发问题，预期选择 backend-concurrency-engineer。
+2. 输入 `/skills` 查看已安装技能。
+3. 确认全部生产技能 ID 均出现，数量以 `python scripts/validate_skills.py` 的当前输出为准。
+4. 提出一个 API 设计问题，预期选择 backend-api-engineer。
+5. 提出一个前台界面问题，预期选择 frontend-user-developer。
+6. 提出一个并发问题，预期选择 backend-concurrency-engineer。
 ```
 
 ## OpenCode
@@ -59,7 +64,7 @@
 
 ```text
 1. 列出已安装技能。
-2. 确认全部 20 个生产技能 ID 均出现。
+2. 确认全部生产技能 ID 均出现，数量以 `python scripts/validate_skills.py` 的当前输出为准。
 3. 提出一个领域建模问题，预期选择 backend-domain-engineer。
 4. 提出一个集成问题，预期选择 backend-integration-engineer。
 5. 提出一个数据访问问题，预期选择 backend-data-access-engineer。
@@ -79,19 +84,19 @@
 - agent: codex-cli
   version: <agent-version>
   install_path: <path>
-  skills_visible: 20/20
+  skills_visible: <visible-count>/<production-skill-count>
   invocation_tests: pass
   notes: <none or deviation>
 - agent: claude-code
   version: <agent-version>
   install_path: <path>
-  skills_visible: 20/20
+  skills_visible: <visible-count>/<production-skill-count>
   invocation_tests: pass
   notes: <none or deviation>
 - agent: opencode
   version: <agent-version>
   install_path: <path>
-  skills_visible: 20/20
+  skills_visible: <visible-count>/<production-skill-count>
   invocation_tests: pass
   notes: <none or deviation>
 ```

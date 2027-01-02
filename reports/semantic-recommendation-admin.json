@@ -1,25 +1,13 @@
 {
   "query": "实现后台管理系统的批量审批流程",
   "matched_skills": [
-    "frontend-admin-designer",
     "frontend-admin-developer",
+    "frontend-admin-designer",
     "devops-engineer",
     "system-architect",
-    "documentation-engineer"
+    "frontend-user-developer"
   ],
   "graph_edges": [
-    {
-      "from": "requirements-analyst",
-      "to": "frontend-admin-designer",
-      "relation": "handoff",
-      "reason": "Operator workflows and permission models drive admin design."
-    },
-    {
-      "from": "chief-architect",
-      "to": "system-architect",
-      "relation": "handoff",
-      "reason": "Architecture decisions guide system structure."
-    },
     {
       "from": "system-architect",
       "to": "backend-api-engineer",
@@ -45,16 +33,28 @@
       "reason": "Permission UX must align with backend authorization."
     },
     {
+      "from": "frontend-user-developer",
+      "to": "performance-engineer",
+      "relation": "support",
+      "reason": "Frontend budgets and bottlenecks require performance analysis."
+    },
+    {
+      "from": "frontend-user-developer",
+      "to": "test-architect",
+      "relation": "handoff",
+      "reason": "Critical UI states require test coverage."
+    },
+    {
       "from": "frontend-admin-developer",
       "to": "test-architect",
       "relation": "handoff",
       "reason": "Workflows, permissions, and batch failures require tests."
     },
     {
-      "from": "code-reviewer",
-      "to": "documentation-engineer",
+      "from": "frontend-admin-developer",
+      "to": "backend-api-engineer",
       "relation": "handoff",
-      "reason": "Accepted decisions require documentation."
+      "reason": "Admin workflows require backend API contracts for batch operations."
     },
     {
       "from": "devops-engineer",
@@ -75,13 +75,13 @@
     "backend-integration-engineer",
     "frontend-admin-designer",
     "frontend-admin-developer",
-    "security-architect",
-    "reliability-engineer",
     "devops-engineer",
-    "test-architect",
-    "documentation-engineer"
+    "test-architect"
   ],
   "excluded_skills": [
+    "market-researcher",
+    "solution-researcher",
+    "product-manager",
     "requirements-analyst",
     "chief-architect",
     "data-architect",
@@ -90,8 +90,14 @@
     "backend-concurrency-engineer",
     "frontend-user-designer",
     "frontend-user-developer",
+    "security-architect",
     "performance-engineer",
-    "code-reviewer"
+    "reliability-engineer",
+    "code-reviewer",
+    "documentation-engineer"
   ],
-  "confidence": 0.145
+  "matched_intents": [
+    "frontend-admin"
+  ],
+  "confidence": 0.095
 }

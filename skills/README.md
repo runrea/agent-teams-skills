@@ -26,6 +26,9 @@
 
 ### 架构与需求团队
 
+- market-researcher
+- solution-researcher
+- product-manager
 - chief-architect
 - requirements-analyst
 - system-architect

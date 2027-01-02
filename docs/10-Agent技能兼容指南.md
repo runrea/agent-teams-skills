@@ -49,6 +49,7 @@ description: >-
 Frontmatter 负责 Agent 发现技能。正文继续保留团队契约：
 
 - Role
+- Professional Standards
 - Responsibility
 - Professional Method
 - Input
@@ -57,4 +58,5 @@ Frontmatter 负责 Agent 发现技能。正文继续保留团队契约：
 - Constraints
 - Quality Gate
 - Collaboration
+- References
 

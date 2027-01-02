@@ -1,5 +1,8 @@
 {
   "nodes": [
+    { "id": "market-researcher", "group": "product-discovery", "trigger": "Use when market size, segments, competitors, users, pricing models, or product opportunities need evidence-based research." },
+    { "id": "solution-researcher", "group": "product-discovery", "trigger": "Use when existing online products, open-source projects, technical capabilities, maturity, licensing, or reusable components must be researched." },
+    { "id": "product-manager", "group": "product-discovery", "trigger": "Use when product strategy, positioning, commercial roadmap, monetization, priorities, or product tradeoffs need to be decided." },
     { "id": "requirements-analyst", "group": "requirements", "trigger": "Use when project goals, scope, assumptions, boundaries, or acceptance criteria are unclear or need to be formalized." },
     { "id": "chief-architect", "group": "architecture", "trigger": "Use when overall architecture decisions, cross-domain tradeoffs, risk balancing, or expert conflict resolution are required." },
     { "id": "system-architect", "group": "architecture", "trigger": "Use when designing system structure, module responsibilities, dependencies, interfaces, or technical stack boundaries." },
@@ -22,6 +25,11 @@
     { "id": "documentation-engineer", "group": "documentation", "trigger": "Use when creating decision records, architecture documentation, API documentation, or reusable technical knowledge." }
   ],
   "edges": [
+    { "from": "market-researcher", "to": "product-manager", "relation": "handoff", "reason": "Market insights and user evidence feed product strategy." },
+    { "from": "solution-researcher", "to": "product-manager", "relation": "handoff", "reason": "Capability and risk comparisons inform differentiation." },
+    { "from": "solution-researcher", "to": "chief-architect", "relation": "handoff", "reason": "Solution evidence guides architecture tradeoff decisions." },
+    { "from": "product-manager", "to": "requirements-analyst", "relation": "handoff", "reason": "Product decisions define the problem space for requirements." },
+    { "from": "product-manager", "to": "chief-architect", "relation": "conflict-resolution", "reason": "Commercial goals and technical constraints require arbitration." },
     { "from": "requirements-analyst", "to": "chief-architect", "relation": "handoff", "reason": "Clarified requirements feed architecture tradeoff decisions." },
     { "from": "requirements-analyst", "to": "frontend-user-designer", "relation": "handoff", "reason": "User journeys and acceptance criteria drive experience design." },
     { "from": "requirements-analyst", "to": "frontend-admin-designer", "relation": "handoff", "reason": "Operator workflows and permission models drive admin design." },
@@ -49,7 +57,7 @@
     { "from": "devops-engineer", "to": "security-architect", "relation": "review", "reason": "Pipelines, secrets, and environments require security review." }
   ],
   "scenarios": [
-    { "id": "SC-USER-PRODUCT", "name": "前台产品端到端", "skills": ["requirements-analyst", "frontend-user-designer", "backend-api-engineer", "frontend-user-developer", "test-architect", "code-reviewer"] },
+    { "id": "SC-USER-PRODUCT", "name": "前台产品端到端", "skills": ["market-researcher", "solution-researcher", "product-manager", "requirements-analyst", "frontend-user-designer", "backend-api-engineer", "frontend-user-developer", "test-architect", "code-reviewer"] },
     { "id": "SC-ADMIN-CONSOLE", "name": "后台管理系统端到端", "skills": ["requirements-analyst", "frontend-admin-designer", "security-architect", "backend-api-engineer", "frontend-admin-developer", "test-architect"] },
     { "id": "SC-ORDER-TRANSACTION", "name": "订单交易高并发", "skills": ["backend-domain-engineer", "backend-data-access-engineer", "backend-concurrency-engineer", "reliability-engineer", "test-architect"] },
     { "id": "SC-EVENT-DRIVEN", "name": "事件驱动集成", "skills": ["backend-domain-engineer", "backend-integration-engineer", "reliability-engineer", "performance-engineer", "test-architect"] },

@@ -20,6 +20,7 @@
 - 以 `Use when` 开头的描述。
 - `## Name`
 - `## Role`
+- `## Professional Standards`
 - `## Responsibility`
 - `## Professional Method`
 - `## Input`
@@ -28,6 +29,9 @@
 - `## Constraints`
 - `## Quality Gate`
 - `## Collaboration`
+- `## References`
+
+`Professional Standards` 记录技能必须遵循的专业依据；`References` 记录引用来源。两者必须一致，不得把同一标准拆成不同定义。
 
 ## 变更规则
 
@@ -38,7 +42,16 @@
 
 ## 验证
 
-提交前运行：
+按变更类型运行对应验证命令：
+
+| 变更类型 | 验证命令 |
+| --- | --- |
+| 新增或修改生产技能、`AGENTS.md`、团队契约 | `python scripts/validate_skills.py` |
+| 新增技能 | `python scripts/validate_skills.py`，再按 `docs/13-Agent兼容冒烟测试.md` 执行受影响 Agent 冒烟测试 |
+| 修改发布或兼容性文档 | `python scripts/validate_skills.py`，并核对安装、验证和结论描述一致 |
+| 修改 Claude Code 相关发布说明 | `python scripts/validate_skills.py`；真实安装、`/skills` 识别和调用测试完成后才能标注通过 |
+
+基础校验命令：
 
 ```powershell
 python scripts/validate_skills.py

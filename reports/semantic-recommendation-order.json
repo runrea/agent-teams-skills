@@ -1,19 +1,13 @@
 {
   "query": "设计一个高并发订单接口，需要权限控制和压测",
   "matched_skills": [
-    "frontend-admin-developer",
     "backend-concurrency-engineer",
-    "frontend-admin-designer",
-    "test-architect",
+    "security-architect",
+    "backend-api-engineer",
+    "performance-engineer",
     "data-architect"
   ],
   "graph_edges": [
-    {
-      "from": "requirements-analyst",
-      "to": "frontend-admin-designer",
-      "relation": "handoff",
-      "reason": "Operator workflows and permission models drive admin design."
-    },
     {
       "from": "data-architect",
       "to": "backend-data-access-engineer",
@@ -21,71 +15,51 @@
       "reason": "Data models and consistency rules guide data access implementation."
     },
     {
-      "from": "backend-domain-engineer",
-      "to": "backend-concurrency-engineer",
-      "relation": "support",
-      "reason": "Invariants may require concurrency control."
+      "from": "backend-api-engineer",
+      "to": "backend-domain-engineer",
+      "relation": "handoff",
+      "reason": "API contracts delegate business rules to the domain layer."
     },
     {
       "from": "backend-concurrency-engineer",
       "to": "performance-engineer",
       "relation": "review",
       "reason": "Concurrency control can create performance bottlenecks."
-    },
-    {
-      "from": "frontend-admin-designer",
-      "to": "frontend-admin-developer",
-      "relation": "handoff",
-      "reason": "Admin specifications guide admin implementation."
-    },
-    {
-      "from": "frontend-admin-designer",
-      "to": "security-architect",
-      "relation": "review",
-      "reason": "Permission UX must align with backend authorization."
-    },
-    {
-      "from": "frontend-user-developer",
-      "to": "test-architect",
-      "relation": "handoff",
-      "reason": "Critical UI states require test coverage."
-    },
-    {
-      "from": "frontend-admin-developer",
-      "to": "test-architect",
-      "relation": "handoff",
-      "reason": "Workflows, permissions, and batch failures require tests."
-    },
-    {
-      "from": "test-architect",
-      "to": "code-reviewer",
-      "relation": "handoff",
-      "reason": "Verified behavior enters code review."
     }
   ],
   "recommended_path": [
     "data-architect",
+    "backend-api-engineer",
+    "backend-domain-engineer",
     "backend-data-access-engineer",
     "backend-concurrency-engineer",
-    "frontend-admin-designer",
-    "frontend-admin-developer",
     "security-architect",
-    "performance-engineer",
-    "test-architect",
-    "code-reviewer"
+    "performance-engineer"
   ],
   "excluded_skills": [
+    "market-researcher",
+    "solution-researcher",
+    "product-manager",
     "requirements-analyst",
     "chief-architect",
     "system-architect",
-    "backend-api-engineer",
-    "backend-domain-engineer",
     "backend-integration-engineer",
     "frontend-user-designer",
+    "frontend-admin-designer",
     "frontend-user-developer",
+    "frontend-admin-developer",
     "reliability-engineer",
     "devops-engineer",
+    "test-architect",
+    "code-reviewer",
     "documentation-engineer"
   ],
-  "confidence": 0.235
+  "matched_intents": [
+    "backend",
+    "backend-api",
+    "performance",
+    "security",
+    "testing"
+  ],
+  "confidence": 0.065
 }

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import re
+import argparse
 from pathlib import Path
 
 ROLE_METADATA = {
@@ -157,6 +158,9 @@ def replace_section(content: str, title: str, body: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Enrich skill metadata documents")
+    parser.add_argument("--apply", action="store_true", help="Write changes; default is dry-run")
+    args = parser.parse_args()
     root = Path(__file__).resolve().parents[1] / "skills"
     for skill_id, metadata in ROLE_METADATA.items():
         path = root / skill_id / "SKILL.md"
@@ -184,8 +188,11 @@ def main() -> None:
         content = replace_section(content, "Role", role_body)
         content = replace_section(content, "Collaboration", collaboration_body)
 
-        path.write_text(content, encoding="utf-8")
-        print(f"Enriched {skill_id}")
+        if args.apply:
+            path.write_text(content, encoding="utf-8")
+            print(f"Enriched {skill_id}")
+        else:
+            print(f"Would enrich {skill_id}")
 
 
 if __name__ == "__main__":

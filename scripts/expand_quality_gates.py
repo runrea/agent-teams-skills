@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import re
+import argparse
 from pathlib import Path
 
 GATES = {
@@ -136,13 +137,19 @@ def replace_section(content: str, title: str, body: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Expand quality gates in skill documents")
+    parser.add_argument("--apply", action="store_true", help="Write changes; default is dry-run")
+    args = parser.parse_args()
     root = Path(__file__).resolve().parents[1] / "skills"
     for skill_id, checks in GATES.items():
         path = root / skill_id / "SKILL.md"
         content = path.read_text(encoding="utf-8")
         body = "\n".join(f"- {check}" for check in checks)
-        path.write_text(replace_section(content, "Quality Gate", body), encoding="utf-8")
-        print(f"Expanded quality gate: {skill_id}")
+        if args.apply:
+            path.write_text(replace_section(content, "Quality Gate", body), encoding="utf-8")
+            print(f"Expanded quality gate: {skill_id}")
+        else:
+            print(f"Would expand quality gate: {skill_id}")
 
 
 if __name__ == "__main__":

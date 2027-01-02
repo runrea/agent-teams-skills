@@ -1,6 +1,6 @@
 # 安装指南
 
-当前版本：0.2.0
+当前版本：0.3.0
 
 ## 包结构
 
@@ -35,7 +35,7 @@ Remove-Item -Recurse -Force <codex-skills-root>/_template
 ```
 
 4. 技能专属资产会随技能目录一起复制。
-5. 确认 Agent 能识别全部 20 个生产技能 ID。
+5. 确认 Agent 能识别全部生产技能 ID，数量以 `python scripts/validate_skills.py` 的当前输出为准。
 
 ### 在 Codex CLI 中强制使用团队技能
 
@@ -55,16 +55,35 @@ Add-Content -LiteralPath $env:USERPROFILE\.codex\AGENTS.md -Value (Get-Content -
 
 ## 安装到 Claude Code
 
-1. 找到你的 Claude Code 技能或插件配置目录。
-2. 将生产技能目录复制到该目录：
+Claude Code 使用 `.claude/skills/<skill-id>/SKILL.md` 结构。个人技能适用于所有本地项目，项目技能仅适用于当前仓库：
+
+- 个人技能目录：`~/.claude/skills`
+- 项目技能目录：`<project>/.claude/skills`
+
+个人安装：
 
 ```powershell
-Copy-Item -Recurse skills/* <claude-skills-root>/
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills"
+Copy-Item -Recurse skills/* "$env:USERPROFILE\.claude\skills\"
+Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\skills\_template" -ErrorAction SilentlyContinue
 ```
 
-3. 技能专属资产会随技能目录一起复制。
-4. 从目标目录移除 `_template`。
-5. 确认 Agent 能识别全部 20 个生产技能 ID。
+项目安装：
+
+```powershell
+New-Item -ItemType Directory -Force .claude\skills
+Copy-Item -Recurse skills/* .claude\skills\
+Remove-Item -Recurse -Force .claude\skills\_template -ErrorAction SilentlyContinue
+```
+
+技能专属资产会随技能目录一起复制。不要只复制 `SKILL.md`。
+
+### 验证 Claude Code
+
+1. 启动新的 Claude Code 会话。
+2. 在提示符中输入 `/skills`，确认生产技能 ID 均出现，数量以 `python scripts/validate_skills.py` 的当前输出为准。
+3. 提出 API 设计、前台界面和并发问题，确认能按预期调用 `backend-api-engineer`、`frontend-user-developer` 和 `backend-concurrency-engineer`。
+4. 记录 Claude Code 版本、安装路径和 `/skills` 可见数量。未完成真实验证时，不得在发布文档中标注 Claude Code 通过。
 
 ## 安装到 OpenCode
 
@@ -170,14 +189,10 @@ cp /path/to/agent-teams-skills/AGENTS.md .opencode/AGENTS.md
 ### 验证
 
 1. 启动新的 OpenCode 会话。
-2. 询问“列出当前可用技能”，确认 20 个生产技能 ID 均出现。
+2. 询问“列出当前可用技能”，确认生产技能 ID 均出现，数量以 `python scripts/validate_skills.py` 的当前输出为准。
 3. 提出领域建模问题，预期选择 `backend-domain-engineer`。
 4. 提出集成问题，预期选择 `backend-integration-engineer`。
 5. 检查回答开头是否报告团队技能链。
-
-3. 技能专属资产会随技能目录一起复制。
-4. 从目标目录移除 `_template`。
-5. 确认 Agent 能识别全部 20 个生产技能 ID。
 
 ## 源码方式使用
 
@@ -191,11 +206,7 @@ cp /path/to/agent-teams-skills/AGENTS.md .opencode/AGENTS.md
 python scripts/validate_skills.py
 ```
 
-预期结果：
-
-```text
-Skill package validation passed: 20 skills
-```
+预期结果：命令成功退出，并输出 `Skill package validation passed: <当前生产技能数量> skills`。
 
 然后执行 `docs/13-Agent兼容冒烟测试.md` 中的冒烟测试清单。
 

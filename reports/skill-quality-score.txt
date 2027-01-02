@@ -1,20 +1,32 @@
 PASS 100 backend-api-engineer
 PASS 100 backend-concurrency-engineer
-PASS 100 backend-data-access-engineer
+PASS  98 backend-data-access-engineer
+     - limited evidence language: 7/8
 PASS 100 backend-domain-engineer
-PASS 100 backend-integration-engineer
+PASS  98 backend-integration-engineer
+     - limited evidence language: 5/8
 PASS 100 chief-architect
 PASS 100 code-reviewer
-PASS 100 data-architect
+PASS  98 data-architect
+     - limited evidence language: 4/8
 PASS 100 devops-engineer
 PASS 100 documentation-engineer
-PASS 100 frontend-admin-designer
-PASS 100 frontend-admin-developer
-PASS 100 frontend-user-designer
+PASS  98 frontend-admin-designer
+     - limited evidence language: 0/8
+PASS  98 frontend-admin-developer
+     - limited evidence language: 6/8
+PASS  98 frontend-user-designer
+     - limited evidence language: 6/8
 PASS 100 frontend-user-developer
+PASS 100 market-researcher
 PASS 100 performance-engineer
-PASS 100 reliability-engineer
-PASS 100 requirements-analyst
-PASS 100 security-architect
+PASS 100 product-manager
+PASS  98 reliability-engineer
+     - limited evidence language: 5/8
+PASS  98 requirements-analyst
+     - limited evidence language: 7/8
+PASS  98 security-architect
+     - limited evidence language: 5/8
+PASS 100 solution-researcher
 PASS 100 system-architect
 PASS 100 test-architect

@@ -121,11 +121,27 @@
       ]
     },
     {
+      "id": "market-researcher",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "ESOMAR / ICC Code"
+      ]
+    },
+    {
       "id": "performance-engineer",
       "score": 100,
       "findings": [],
       "standards": [
         "ISO/IEC 25010 / Google SRE"
+      ]
+    },
+    {
+      "id": "product-manager",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "Lean Startup"
       ]
     },
     {
@@ -154,6 +170,14 @@
       "standards": [
         "ISO/IEC 27001 / NIST CSF / OWASP SAMM",
         "RBAC / ABAC / ISO 27001"
+      ]
+    },
+    {
+      "id": "solution-researcher",
+      "score": 100,
+      "findings": [],
+      "standards": [
+        "OpenChain / SPDX"
       ]
     },
     {

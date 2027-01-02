@@ -83,7 +83,17 @@
       "findings": []
     },
     {
+      "id": "market-researcher",
+      "score": 100,
+      "findings": []
+    },
+    {
       "id": "performance-engineer",
+      "score": 100,
+      "findings": []
+    },
+    {
+      "id": "product-manager",
       "score": 100,
       "findings": []
     },
@@ -107,6 +117,11 @@
       "findings": [
         "limited evidence language: 5/8"
       ]
+    },
+    {
+      "id": "solution-researcher",
+      "score": 100,
+      "findings": []
     },
     {
       "id": "system-architect",

@@ -1,29 +1,18 @@
 {
   "query": "设计一个高并发订单接口，需要权限控制和压测",
   "matched_skills": [
-    "backend-api-engineer",
     "backend-concurrency-engineer",
+    "security-architect",
+    "backend-api-engineer",
     "performance-engineer",
-    "security-architect"
+    "data-architect"
   ],
   "graph_edges": [
     {
-      "from": "chief-architect",
-      "to": "security-architect",
-      "relation": "conflict-resolution",
-      "reason": "Security tradeoffs may require chief architect arbitration."
-    },
-    {
-      "from": "chief-architect",
-      "to": "performance-engineer",
-      "relation": "conflict-resolution",
-      "reason": "Performance and cost tradeoffs may require arbitration."
-    },
-    {
-      "from": "system-architect",
-      "to": "backend-api-engineer",
+      "from": "data-architect",
+      "to": "backend-data-access-engineer",
       "relation": "handoff",
-      "reason": "System boundaries define API contracts."
+      "reason": "Data models and consistency rules guide data access implementation."
     },
     {
       "from": "backend-api-engineer",
@@ -32,49 +21,28 @@
       "reason": "API contracts delegate business rules to the domain layer."
     },
     {
-      "from": "backend-domain-engineer",
-      "to": "backend-concurrency-engineer",
-      "relation": "support",
-      "reason": "Invariants may require concurrency control."
-    },
-    {
       "from": "backend-concurrency-engineer",
       "to": "performance-engineer",
       "relation": "review",
       "reason": "Concurrency control can create performance bottlenecks."
-    },
-    {
-      "from": "frontend-admin-designer",
-      "to": "security-architect",
-      "relation": "review",
-      "reason": "Permission UX must align with backend authorization."
-    },
-    {
-      "from": "frontend-user-developer",
-      "to": "performance-engineer",
-      "relation": "support",
-      "reason": "Frontend budgets and bottlenecks require performance analysis."
-    },
-    {
-      "from": "devops-engineer",
-      "to": "security-architect",
-      "relation": "review",
-      "reason": "Pipelines, secrets, and environments require security review."
     }
   ],
   "recommended_path": [
+    "data-architect",
     "backend-api-engineer",
     "backend-domain-engineer",
+    "backend-data-access-engineer",
     "backend-concurrency-engineer",
     "security-architect",
     "performance-engineer"
   ],
   "excluded_skills": [
+    "market-researcher",
+    "solution-researcher",
+    "product-manager",
     "requirements-analyst",
     "chief-architect",
     "system-architect",
-    "data-architect",
-    "backend-data-access-engineer",
     "backend-integration-engineer",
     "frontend-user-designer",
     "frontend-admin-designer",
@@ -86,5 +54,12 @@
     "code-reviewer",
     "documentation-engineer"
   ],
-  "confidence": 0.2
+  "matched_intents": [
+    "backend",
+    "backend-api",
+    "performance",
+    "security",
+    "testing"
+  ],
+  "confidence": 0.065
 }

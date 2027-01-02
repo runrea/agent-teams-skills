@@ -47,6 +47,20 @@ def test_backend_and_admin_flow_can_coexist():
     assert "frontend-user-developer" not in result["recommended_path"]
 
 
+def test_product_discovery_flow():
+    result = recommend("进行市场调研、竞品分析和用户访谈，并制定产品路线图")
+    assert "market-researcher" in result["matched_skills"]
+    assert "product-manager" in result["recommended_path"]
+    assert "requirements-analyst" in result["recommended_path"]
+
+
+def test_solution_research_flow():
+    result = recommend("调研开源项目和线上产品能力、许可证与可复用组件")
+    assert "solution-researcher" in result["matched_skills"]
+    assert "product-manager" in result["recommended_path"]
+    assert "chief-architect" in result["recommended_path"]
+
+
 def test_no_matching_query_has_zero_confidence_and_no_skills():
     result = recommend("zzzqqxwww")
     assert result["matched_skills"] == []

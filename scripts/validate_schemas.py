@@ -15,6 +15,26 @@ def load(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def validate_generated_contract(root: Path) -> None:
+    schema = load(root / "schemas" / "skill-contract.schema.json")
+    generated = load(root / "schemas" / "skills.generated.json")
+    jsonschema.validate(generated, schema)
+
+    generated_ids = [skill["id"] for skill in generated["skills"]]
+    duplicate_ids = {skill_id for skill_id in generated_ids if generated_ids.count(skill_id) > 1}
+    if duplicate_ids:
+        raise ValueError(f"Duplicate generated skill IDs: {sorted(duplicate_ids)}")
+
+    expected_ids = {
+        path.parent.name
+        for path in (root / "skills").glob("*/SKILL.md")
+        if path.parent.name != "_template"
+    }
+    if set(generated_ids) != expected_ids:
+        mismatched_ids = set(generated_ids).symmetric_difference(expected_ids)
+        raise ValueError(f"Generated skill ID mismatch: {sorted(mismatched_ids)}")
+
+
 def main() -> int:
     schemas = {
         "skill-contract": ROOT / "schemas" / "skill-contract.schema.json",
@@ -28,6 +48,13 @@ def main() -> int:
     graph_schema = load(schemas["skill-graph"])
     graph = load(ROOT / "docs" / "skill-graph" / "skill-graph.json")
     jsonschema.validate(graph, graph_schema)
+
+    try:
+        validate_generated_contract(ROOT)
+    except ValueError as error:
+        print(error)
+        return 1
+    print(f"Validated generated skills: {len(load(ROOT / 'schemas' / 'skills.generated.json')['skills'])}")
 
     node_ids = [node["id"] for node in graph["nodes"]]
     expected_ids = {

@@ -10,6 +10,36 @@
       "范围",
       "验收"
     ],
+    "market-research": [
+      "market research",
+      "market size",
+      "competitor",
+      "user interview",
+      "市场调研",
+      "市场规模",
+      "竞品",
+      "用户访谈"
+    ],
+    "solution-research": [
+      "online product",
+      "open source",
+      "open-source",
+      "license",
+      "线上产品",
+      "开源",
+      "许可证",
+      "技术调研"
+    ],
+    "product": [
+      "product strategy",
+      "product roadmap",
+      "monetization",
+      "pricing",
+      "产品战略",
+      "产品路线图",
+      "商业化",
+      "定价"
+    ],
     "architecture": [
       "architecture",
       "tradeoff",
@@ -133,6 +163,15 @@
   "skill_intents": {
     "requirements-analyst": [
       "requirements"
+    ],
+    "market-researcher": [
+      "market-research"
+    ],
+    "solution-researcher": [
+      "solution-research"
+    ],
+    "product-manager": [
+      "product"
     ],
     "chief-architect": [
       "architecture"

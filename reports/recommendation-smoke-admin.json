@@ -1,14 +1,24 @@
 {
   "query": "实现后台管理系统的批量审批流程",
   "matched_skills": [
-    "frontend-admin-designer"
+    "frontend-admin-developer",
+    "frontend-admin-designer",
+    "devops-engineer",
+    "system-architect",
+    "frontend-user-developer"
   ],
   "graph_edges": [
     {
-      "from": "requirements-analyst",
-      "to": "frontend-admin-designer",
+      "from": "system-architect",
+      "to": "backend-api-engineer",
       "relation": "handoff",
-      "reason": "Operator workflows and permission models drive admin design."
+      "reason": "System boundaries define API contracts."
+    },
+    {
+      "from": "system-architect",
+      "to": "backend-integration-engineer",
+      "relation": "handoff",
+      "reason": "External dependencies define integration boundaries."
     },
     {
       "from": "frontend-admin-designer",
@@ -21,31 +31,73 @@
       "to": "security-architect",
       "relation": "review",
       "reason": "Permission UX must align with backend authorization."
+    },
+    {
+      "from": "frontend-user-developer",
+      "to": "performance-engineer",
+      "relation": "support",
+      "reason": "Frontend budgets and bottlenecks require performance analysis."
+    },
+    {
+      "from": "frontend-user-developer",
+      "to": "test-architect",
+      "relation": "handoff",
+      "reason": "Critical UI states require test coverage."
+    },
+    {
+      "from": "frontend-admin-developer",
+      "to": "test-architect",
+      "relation": "handoff",
+      "reason": "Workflows, permissions, and batch failures require tests."
+    },
+    {
+      "from": "frontend-admin-developer",
+      "to": "backend-api-engineer",
+      "relation": "handoff",
+      "reason": "Admin workflows require backend API contracts for batch operations."
+    },
+    {
+      "from": "devops-engineer",
+      "to": "reliability-engineer",
+      "relation": "review",
+      "reason": "Release and rollback safety must satisfy SLO requirements."
+    },
+    {
+      "from": "devops-engineer",
+      "to": "security-architect",
+      "relation": "review",
+      "reason": "Pipelines, secrets, and environments require security review."
     }
   ],
   "recommended_path": [
+    "system-architect",
+    "backend-api-engineer",
+    "backend-integration-engineer",
     "frontend-admin-designer",
     "frontend-admin-developer",
-    "security-architect"
+    "devops-engineer",
+    "test-architect"
   ],
   "excluded_skills": [
+    "market-researcher",
+    "solution-researcher",
+    "product-manager",
     "requirements-analyst",
     "chief-architect",
-    "system-architect",
     "data-architect",
-    "backend-api-engineer",
     "backend-domain-engineer",
     "backend-data-access-engineer",
-    "backend-integration-engineer",
     "backend-concurrency-engineer",
     "frontend-user-designer",
     "frontend-user-developer",
+    "security-architect",
     "performance-engineer",
     "reliability-engineer",
-    "devops-engineer",
-    "test-architect",
     "code-reviewer",
     "documentation-engineer"
   ],
-  "confidence": 0.2
+  "matched_intents": [
+    "frontend-admin"
+  ],
+  "confidence": 0.095
 }

@@ -26,6 +26,9 @@ SECTION_TITLES = {
 }
 NAME_TRANSLATIONS = {
     "chief-architect": "Chief Architect",
+    "market-researcher": "Market Researcher",
+    "solution-researcher": "Solution Researcher",
+    "product-manager": "Product Manager",
     "requirements-analyst": "Requirements Analyst",
     "system-architect": "System Architect",
     "data-architect": "Data Architect",
@@ -56,6 +59,9 @@ FRONTMATTER_RE = re.compile(
 
 DESCRIPTION_TRANSLATIONS = {
     "chief-architect": "Use when overall architecture decisions, cross-domain tradeoffs, risk balancing, or expert conflict resolution are required.",
+    "market-researcher": "Use when market size, segments, competitors, users, pricing models, or product opportunities need evidence-based research.",
+    "solution-researcher": "Use when existing online products, open-source projects, technical capabilities, maturity, licensing, or reusable components must be researched.",
+    "product-manager": "Use when product strategy, positioning, commercial roadmap, monetization, priorities, or product tradeoffs need to be decided.",
     "requirements-analyst": "Use when project goals, scope, assumptions, boundaries, or acceptance criteria are unclear or need to be formalized.",
     "system-architect": "Use when designing system structure, module responsibilities, dependencies, interfaces, or technical stack boundaries.",
     "data-architect": "Use when designing data models, storage strategy, consistency rules, data lifecycle, access strategy, or migration plans.",
@@ -121,10 +127,13 @@ def build_skill(content: str) -> dict:
     return result
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build and validate machine-readable skill data")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    args = parser.parse_args()
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="validate generated data without writing (default)")
+    mode.add_argument("--write", action="store_true", help="write generated data after validation")
+    args = parser.parse_args(argv)
 
     skills_dir = args.root / "skills"
     skills = []
@@ -138,8 +147,20 @@ def main() -> int:
     jsonschema.validate({"skills": skills}, schema)
 
     output_path = args.root / "schemas" / "skills.generated.json"
-    output_path.write_text(json.dumps({"skills": skills}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Validated and generated {len(skills)} machine-readable skills: {output_path}")
+    generated_data = json.dumps({"skills": skills}, ensure_ascii=False, indent=2) + "\n"
+    if args.write:
+        output_path.write_text(generated_data, encoding="utf-8")
+        print(f"Validated and generated {len(skills)} machine-readable skills: {output_path}")
+        return 0
+
+    if not output_path.is_file():
+        print(f"Generated skill data is missing: {output_path}")
+        return 1
+    if output_path.read_text(encoding="utf-8") != generated_data:
+        print(f"Generated skill data is stale: {output_path}")
+        return 1
+
+    print(f"Validated {len(skills)} machine-readable skills: {output_path}")
     return 0
 
 

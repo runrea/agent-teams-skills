@@ -17,6 +17,30 @@
       "terms": ["stakeholder", "goal", "scope", "functional requirement", "non-functional requirement", "constraint", "assumption", "acceptance criterion", "verification", "validation"]
     },
     {
+      "domain": "market-research",
+      "source": "ESOMAR / ICC Code",
+      "version": "current / 2016 / 2008",
+      "url": "https://esomar.org/standards-and-codes",
+      "skills": ["market-researcher"],
+      "terms": ["market size", "segment", "competitor", "pricing", "user interview", "evidence strength", "insight", "opportunity", "willingness to pay", "alternative"]
+    },
+    {
+      "domain": "solution-research",
+      "source": "OpenChain / SPDX",
+      "version": "2.1 / current / 2011",
+      "url": "https://spdx.dev/",
+      "skills": ["solution-researcher"],
+      "terms": ["open source", "online product", "capability matrix", "maturity", "community activity", "security advisory", "license compatibility", "reusable component", "integration cost", "evidence version"]
+    },
+    {
+      "domain": "product-management",
+      "source": "Lean Startup",
+      "version": "1984 / current / 2011",
+      "url": "https://www.leanstartup.com/",
+      "skills": ["product-manager"],
+      "terms": ["product strategy", "target user", "value proposition", "differentiation", "commercialization", "roadmap", "prioritization", "success metric", "anti-metric", "exit criterion"]
+    },
+    {
       "domain": "data",
       "source": "DAMA-DMBOK",
       "version": "2nd edition",

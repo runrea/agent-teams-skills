@@ -1,6 +1,6 @@
 # agent-teams-skills
 
-当前版本：0.2.0
+当前版本：0.3.0
 
 ## 项目定位
 
@@ -14,6 +14,19 @@
 - **自由组合，不锁死路径**：技能通过“输入—输出契约”协作，而不是通过预设流程串联。
 - **专业补充模型能力**：模型负责推理与创造性组合，skill 提供行业最佳实践、质量控制和专业判断。
 
+## 快速开始
+
+1. 克隆或下载本仓库。
+2. 按目标 Agent 阅读 [INSTALL.md](INSTALL.md)，选择 Codex CLI、Claude Code 或 OpenCode 的安装方式。
+3. 从仓库根目录运行：
+
+```powershell
+python scripts/validate_skills.py
+```
+
+4. 确认命令成功退出，并记录输出中的当前生产技能数量。
+5. 按 [Agent 兼容冒烟测试](docs/13-Agent兼容冒烟测试.md) 验证技能可发现和可调用；Claude Code 未真实测试前不得标记通过。
+
 ## 文档索引
 
 | 文档 | 说明 |
@@ -25,7 +38,7 @@
 | [技能调用记录规范](docs/06-技能调用记录.md) | 技能参与可观测性与追溯记录格式 |
 | [契约合规检查清单](docs/08-契约合规检查清单.md) | 技能契约、调用记录和交付有效性检查标准 |
 | [编排示例](docs/09-编排示例.md) | 链式与并行自由组合的参考案例 |
-| [Agent Skill 兼容指南](docs/10-Agent技能兼容指南.md) | Codex / Claude Code / OpenCode 的通用格式与部署说明 |
+| [Agent Skill 兼容指南](docs/10-Agent技能兼容指南.md) | Codex / Claude Code / OpenCode 的通用格式、部署路径与契约字段 |
 | [后端团队拆分方案](docs/11-后端团队拆分方案.md) | 后端专业子团队职责边界与组合策略 |
 | [Agent 兼容冒烟测试](docs/13-Agent兼容冒烟测试.md) | Codex / Claude Code / OpenCode 安装与调用验证清单 |
 | [前端团队拆分方案](docs/17-前端团队拆分方案.md) | 前端设计/开发角色边界与协作契约 |

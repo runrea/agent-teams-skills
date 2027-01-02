@@ -26,14 +26,20 @@ PASS 100 frontend-user-designer
      standards: ISO 9241 / WCAG
 PASS 100 frontend-user-developer
      standards: ISO 9241 / WCAG, OpenAPI / Google API Design Guide
+PASS 100 market-researcher
+     standards: ESOMAR / ICC Code
 PASS 100 performance-engineer
      standards: ISO/IEC 25010 / Google SRE
+PASS 100 product-manager
+     standards: Lean Startup
 PASS 100 reliability-engineer
      standards: DORA / ITIL, Enterprise Integration Patterns, Google SRE, ISO/IEC 25010 / Google SRE
 PASS 100 requirements-analyst
      standards: IEEE 830 / ISO/IEC/IEEE 29148
 PASS 100 security-architect
      standards: ISO/IEC 27001 / NIST CSF / OWASP SAMM, RBAC / ABAC / ISO 27001
+PASS 100 solution-researcher
+     standards: OpenChain / SPDX
 PASS 100 system-architect
      standards: ISO/IEC/IEEE 42010
 PASS 100 test-architect

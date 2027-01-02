@@ -12,7 +12,7 @@
         "required": ["id", "group", "trigger"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
-          "group": { "enum": ["backend", "frontend-design", "frontend-development", "architecture", "requirements", "quality", "operations", "documentation"] },
+          "group": { "enum": ["backend", "frontend-design", "frontend-development", "architecture", "product-discovery", "requirements", "quality", "operations", "documentation"] },
           "trigger": { "type": "string", "pattern": "^Use when .+" }
         },
         "additionalProperties": false
