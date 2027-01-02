@@ -105,3 +105,6 @@ description: >-
 - 上游输入：业务流程、质量属性和既有系统约束。
 - 下游交付：架构图、组件定义和依赖规则。
 - 冲突处理：当结构设计与安全、性能约束冲突时参与裁决。
+## References
+
+- ISO/IEC/IEEE 42010 / Software Architecture: The Hard Parts

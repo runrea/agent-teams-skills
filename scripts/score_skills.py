@@ -70,6 +70,18 @@ def score_skill(content: str) -> tuple[int, list[str]]:
         score -= 3
         findings.append("content may be oversized")
 
+    measurable = len(re.findall(r"\b\d+(?:\.\d+)?%?\b|P(50|95|99)|SLO|SLI", content))
+    if measurable < 5:
+        score -= 4
+        findings.append(f"limited measurable criteria: {measurable}/5")
+    evidence = len(re.findall(r"验证|测试|证据|复现|监控|指标|trace", content, re.I))
+    if evidence < 8:
+        score -= 4
+        findings.append(f"limited evidence language: {evidence}/8")
+    if "References" not in content:
+        score -= 2
+        findings.append("missing references section")
+
     return max(0, min(100, score)), findings
 
 

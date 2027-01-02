@@ -23,9 +23,11 @@ def main() -> int:
 
     referenced_skills: set[str] = set()
     for standard in data.get("standards", []):
-        for field in ("domain", "source", "skills", "terms"):
+        for field in ("domain", "source", "version", "url", "skills", "terms"):
             if not standard.get(field):
                 errors.append(f"missing field '{field}' in standard: {standard.get('domain')}")
+        if not standard.get("url", "").startswith(("https://", "http://")):
+            errors.append(f"invalid URL in standard: {standard.get('domain')}")
         for skill_id in standard.get("skills", []):
             if skill_id not in skill_ids:
                 errors.append(f"unknown skill id: {skill_id}")

@@ -116,3 +116,6 @@ description: >-
 - 上游输入：变更代码、架构契约和测试结果。
 - 下游交付：分级评审意见和修复建议。
 - 冲突处理：当评审意见冲突时按严重级别和证据裁决。
+## References
+
+- Google Engineering Practices / Go Code Review Comments / React Documentation

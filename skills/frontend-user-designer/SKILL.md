@@ -96,3 +96,6 @@ description: >-
 - 上游输入：用户旅程、业务目标和内容结构。
 - 下游交付：体验设计规格和交互规格。
 - 冲突处理：当体验目标与技术约束冲突时给出取舍建议。
+## References
+
+- ISO 9241 / WCAG / Material Design Accessibility

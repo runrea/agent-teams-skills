@@ -13,7 +13,7 @@
   "$defs": {
     "skill": {
       "type": "object",
-      "required": ["id", "name", "name_en", "description", "description_en", "professional_standards", "role", "responsibility", "professional_method", "input", "output_template", "professional_checklist", "constraints", "quality_gate", "collaboration"],
+      "required": ["id", "name", "name_en", "description", "description_en", "professional_standards", "role", "responsibility", "professional_method", "input", "output_template", "professional_checklist", "constraints", "quality_gate", "collaboration", "references"],
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
         "name": { "type": "string", "minLength": 1 },
@@ -35,8 +35,8 @@
         "professional_checklist": { "type": "array", "minItems": 5, "items": { "type": "string" } },
         "constraints": { "type": "array", "minItems": 2, "items": { "type": "string" } },
         "quality_gate": { "type": "array", "minItems": 2, "items": { "type": "string" } },
-        "collaboration": { "type": "array", "minItems": 2, "items": { "type": "string" } }
-        ,
+        "collaboration": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+        "references": { "type": "array", "minItems": 1, "items": { "type": "string" } },
         "worked_example": { "type": "string", "pattern": "^examples/worked-example\\.md$" }
       },
       "additionalProperties": false

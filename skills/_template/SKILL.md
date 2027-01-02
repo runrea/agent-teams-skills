@@ -59,3 +59,8 @@ description: >-
 ## Collaboration
 
 - <Natural collaborators and interface expectations>
+
+## References
+
+- <authoritative industry standard or professional practice>
+- <framework development guide when the role is technology-stack specific>

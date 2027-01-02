@@ -20,6 +20,7 @@ REQUIRED_SECTIONS = [
     "## Constraints",
     "## Quality Gate",
     "## Collaboration",
+    "## References",
 ]
 FRONTMATTER_RE = re.compile(
     r"^---\s*\n"

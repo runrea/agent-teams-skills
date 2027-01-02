@@ -94,3 +94,6 @@ description: >-
 - 下游交付：威胁模型、风险清单和加固建议。
 - 冲突处理：当安全要求与业务进度冲突时坚持风险显式化。
 
+## References
+
+- OWASP SAMM / OWASP ASVS / NIST CSF / ISO/IEC 27001

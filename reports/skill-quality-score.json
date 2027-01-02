@@ -12,8 +12,10 @@
     },
     {
       "id": "backend-data-access-engineer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 7/8"
+      ]
     },
     {
       "id": "backend-domain-engineer",
@@ -22,8 +24,10 @@
     },
     {
       "id": "backend-integration-engineer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 5/8"
+      ]
     },
     {
       "id": "chief-architect",
@@ -37,8 +41,10 @@
     },
     {
       "id": "data-architect",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 4/8"
+      ]
     },
     {
       "id": "devops-engineer",
@@ -52,18 +58,24 @@
     },
     {
       "id": "frontend-admin-designer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 0/8"
+      ]
     },
     {
       "id": "frontend-admin-developer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 6/8"
+      ]
     },
     {
       "id": "frontend-user-designer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 6/8"
+      ]
     },
     {
       "id": "frontend-user-developer",
@@ -77,18 +89,24 @@
     },
     {
       "id": "reliability-engineer",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 5/8"
+      ]
     },
     {
       "id": "requirements-analyst",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 7/8"
+      ]
     },
     {
       "id": "security-architect",
-      "score": 100,
-      "findings": []
+      "score": 98,
+      "findings": [
+        "limited evidence language: 5/8"
+      ]
     },
     {
       "id": "system-architect",

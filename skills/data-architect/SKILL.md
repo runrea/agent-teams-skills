@@ -101,3 +101,6 @@ description: >-
 - 下游交付：数据模型、访问策略、迁移和治理方案。
 - 冲突处理：当一致性与性能或合规冲突时给出取舍建议。
 
+## References
+
+- DAMA-DMBOK / ISO/IEC/IEEE 42010

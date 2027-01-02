@@ -119,3 +119,6 @@ description: >-
 
 
 
+## References
+
+- Diátaxis / ISO/IEC/IEEE 26512 / Microsoft Style Guide

@@ -22,6 +22,7 @@ SECTION_TITLES = {
     "Constraints",
     "Quality Gate",
     "Collaboration",
+    "References",
 }
 NAME_TRANSLATIONS = {
     "chief-architect": "Chief Architect",
@@ -112,6 +113,7 @@ def build_skill(content: str) -> dict:
         "constraints": bullet_items(section_text(content, "Constraints")),
         "quality_gate": bullet_items(section_text(content, "Quality Gate")),
         "collaboration": bullet_items(section_text(content, "Collaboration")),
+        "references": bullet_items(section_text(content, "References")),
         "worked_example": "examples/worked-example.md",
     }
     if result["description"] != result["description_en"]:

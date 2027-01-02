@@ -3,96 +3,128 @@
     {
       "domain": "architecture",
       "source": "ISO/IEC/IEEE 42010",
+      "version": "2022",
+      "url": "https://www.iso.org/standard/74096.html",
       "skills": ["chief-architect", "system-architect"],
       "terms": ["stakeholder", "concern", "viewpoint", "architecture description", "system context", "quality attribute", "tradeoff", "adr", "evolution", "risk"]
     },
     {
       "domain": "requirements",
       "source": "IEEE 830 / ISO/IEC/IEEE 29148",
+      "version": "2018",
+      "url": "https://www.iso.org/standard/72089.html",
       "skills": ["requirements-analyst"],
       "terms": ["stakeholder", "goal", "scope", "functional requirement", "non-functional requirement", "constraint", "assumption", "acceptance criterion", "verification", "validation"]
     },
     {
       "domain": "data",
       "source": "DAMA-DMBOK",
+      "version": "2nd edition",
+      "url": "https://www.dama.org/cpages/body-of-knowledge",
       "skills": ["data-architect", "backend-data-access-engineer"],
       "terms": ["data governance", "data lifecycle", "data quality", "master data", "metadata", "classification", "retention", "lineage", "consistency", "migration", "rollback"]
     },
     {
       "domain": "security",
       "source": "ISO/IEC 27001 / NIST CSF / OWASP SAMM",
+      "version": "2022 / 2.0 / 2.1",
+      "url": "https://www.iso.org/standard/27001",
       "skills": ["security-architect", "devops-engineer"],
       "terms": ["asset", "threat", "vulnerability", "risk", "trust boundary", "authentication", "authorization", "audit", "confidentiality", "integrity", "availability", "supply chain", "least privilege"]
     },
     {
       "domain": "performance",
       "source": "ISO/IEC 25010 / Google SRE",
+      "version": "2023 / 3rd edition",
+      "url": "https://www.iso.org/standard/78176.html",
       "skills": ["performance-engineer", "reliability-engineer"],
       "terms": ["latency", "throughput", "capacity", "workload", "saturation", "error rate", "p50", "p95", "p99", "budget", "bottleneck", "load test", "evidence"]
     },
     {
       "domain": "reliability",
       "source": "Google SRE",
+      "version": "3rd edition",
+      "url": "https://sre.google/books/",
       "skills": ["reliability-engineer", "devops-engineer"],
       "terms": ["sli", "slo", "error budget", "fault", "failure mode", "degradation", "recovery", "observability", "alerting", "incident", "postmortem", "drill"]
     },
     {
       "domain": "testing",
       "source": "ISO/IEC/IEEE 29119",
+      "version": "2022",
+      "url": "https://www.iso.org/standard/78194.html",
       "skills": ["test-architect", "code-reviewer"],
       "terms": ["test plan", "test design", "test level", "test case", "traceability", "coverage", "boundary", "regression", "exit criteria", "defect", "verification"]
     },
     {
       "domain": "code-review",
       "source": "Google Engineering Practices",
+      "version": "2023",
+      "url": "https://google.github.io/eng-practices/",
       "skills": ["code-reviewer"],
       "terms": ["correctness", "maintainability", "severity", "blocker", "major", "minor", "evidence", "impact", "actionable", "re-review"]
     },
     {
       "domain": "api",
       "source": "OpenAPI / Google API Design Guide",
+      "version": "3.1 / current",
+      "url": "https://spec.openapi.org/oas/v3.1.0",
       "skills": ["backend-api-engineer", "frontend-user-developer", "frontend-admin-developer"],
       "terms": ["resource", "contract", "validation", "error model", "idempotency", "versioning", "compatibility", "pagination", "rate limit", "security scheme"]
     },
     {
       "domain": "domain",
       "source": "Domain-Driven Design",
+      "version": "2003",
+      "url": "https://www.domainlanguage.com/ddd/",
       "skills": ["backend-domain-engineer", "backend-integration-engineer"],
       "terms": ["entity", "value object", "aggregate", "invariant", "domain event", "bounded context", "transaction boundary", "use case", "ubiquitous language"]
     },
     {
       "domain": "integration",
       "source": "Enterprise Integration Patterns",
+      "version": "2003",
+      "url": "https://www.enterpriseintegrationpatterns.com/",
       "skills": ["backend-integration-engineer", "reliability-engineer"],
       "terms": ["message", "channel", "router", "timeout", "retry", "backoff", "circuit breaker", "dead letter", "idempotent consumer", "exactly once", "at least once", "traceability"]
     },
     {
       "domain": "concurrency",
       "source": "Java Concurrency in Practice / SEI",
+      "version": "2006 / current",
+      "url": "https://resources.sei.cmu.edu/library/",
       "skills": ["backend-concurrency-engineer"],
       "terms": ["race condition", "critical section", "lock", "deadlock", "liveness", "optimistic concurrency", "backpressure", "atomicity", "isolation", "reentrancy"]
     },
     {
       "domain": "ux",
       "source": "ISO 9241 / WCAG",
+      "version": "current / 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
       "skills": ["frontend-user-designer", "frontend-user-developer", "frontend-admin-designer", "frontend-admin-developer"],
       "terms": ["usability", "user journey", "information architecture", "interaction", "accessibility", "wcag", "keyboard", "focus", "contrast", "empty state", "error recovery", "affordance"]
     },
     {
       "domain": "admin",
       "source": "RBAC / ABAC / ISO 27001",
+      "version": "current / 2022",
+      "url": "https://csrc.nist.gov/projects/role-based-access-control",
       "skills": ["frontend-admin-designer", "frontend-admin-developer", "security-architect"],
       "terms": ["role", "permission", "resource", "action", "least privilege", "segregation of duties", "audit", "batch", "partial failure", "workflow"]
     },
     {
       "domain": "devops",
       "source": "DORA / ITIL",
+      "version": "current / 4",
+      "url": "https://dora.dev/",
       "skills": ["devops-engineer", "reliability-engineer"],
       "terms": ["build", "artifact", "pipeline", "environment", "promotion", "release", "rollback", "configuration", "secrets", "change management", "deployment frequency", "lead time", "mttr", "change failure rate"]
     },
     {
       "domain": "documentation",
       "source": "Diátaxis / ISO/IEC/IEEE 26512",
+      "version": "current / 2018",
+      "url": "https://diataxis.fr/",
       "skills": ["documentation-engineer"],
       "terms": ["audience", "purpose", "information architecture", "tutorial", "how-to", "reference", "explanation", "version", "owner", "review", "changelog", "traceability"]
     }

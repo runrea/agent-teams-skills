@@ -90,3 +90,8 @@ description: >-
 - 下游交付：集成实现、失败策略和可观测性设计。
 - 冲突处理：当外部依赖与业务可用性冲突时给出降级方案。
 
+## References
+
+- GoFrame Development Guide（客户端、日志、错误与中间件规范）
+- Go Code Review Comments / Effective Go / Go Style Guide
+- Domain-Driven Design / Enterprise Integration Patterns

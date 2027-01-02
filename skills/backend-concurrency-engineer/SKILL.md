@@ -86,3 +86,8 @@ description: >-
 - 上游输入：业务不变量、事务边界和资源容量。
 - 下游交付：并发控制、竞态分析和并发测试。
 - 冲突处理：当吞吐与正确性冲突时优先正确性和可恢复性。
+## References
+
+- GoFrame Development Guide（协程管理、定时任务与中间件规范）
+- Go Code Review Comments / Effective Go / Go Style Guide
+- Java Concurrency in Practice / SEI

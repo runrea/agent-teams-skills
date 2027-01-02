@@ -93,3 +93,8 @@ description: >-
 - 上游输入：需求规格、业务流程和一致性要求。
 - 下游交付：领域模型、用例实现和领域测试。
 - 冲突处理：当业务规则冲突时升级需求分析师或首席架构师。
+## References
+
+- GoFrame Development Guide（分层结构、对象管理、业务组件与错误处理规范）
+- Go Code Review Comments / Effective Go / Go Style Guide
+- Domain-Driven Design

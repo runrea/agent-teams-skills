@@ -110,3 +110,6 @@ description: >-
 - 下游交付：测试策略、用例矩阵和验证报告。
 - 冲突处理：当覆盖范围与时间冲突时按风险优先级取舍。
 
+## References
+
+- ISO/IEC/IEEE 29119 / Google Testing Blog

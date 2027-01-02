@@ -95,3 +95,8 @@ description: >-
 - 上游输入：体验设计规格、API 契约和性能预算。
 - 下游交付：页面组件、交互状态和前端测试。
 - 冲突处理：当实现与设计冲突时反馈可实施性并升级。
+## References
+
+- React Documentation（组件、状态、Hooks、性能优化与测试规范）
+- Next.js Documentation（App Router、数据获取、缓存、服务端渲染与部署规范）
+- WCAG / OpenAPI / Google API Design Guide

@@ -93,3 +93,8 @@ description: >-
 - 上游输入：领域模型、系统架构和调用方约束。
 - 下游交付：API 契约、接口实现和契约测试。
 - 冲突处理：当兼容性与业务演进冲突时给出版本策略。
+## References
+
+- GoFrame Development Guide（API、路由、请求/响应、校验、错误处理与中间件规范）
+- Go Code Review Comments / Effective Go / Go Style Guide
+- OpenAPI / Google API Design Guide

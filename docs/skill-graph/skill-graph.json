@@ -42,6 +42,7 @@
     { "from": "frontend-user-developer", "to": "performance-engineer", "relation": "support", "reason": "Frontend budgets and bottlenecks require performance analysis." },
     { "from": "frontend-user-developer", "to": "test-architect", "relation": "handoff", "reason": "Critical UI states require test coverage." },
     { "from": "frontend-admin-developer", "to": "test-architect", "relation": "handoff", "reason": "Workflows, permissions, and batch failures require tests." },
+    { "from": "frontend-admin-developer", "to": "backend-api-engineer", "relation": "handoff", "reason": "Admin workflows require backend API contracts for batch operations." },
     { "from": "test-architect", "to": "code-reviewer", "relation": "handoff", "reason": "Verified behavior enters code review." },
     { "from": "code-reviewer", "to": "documentation-engineer", "relation": "handoff", "reason": "Accepted decisions require documentation." },
     { "from": "devops-engineer", "to": "reliability-engineer", "relation": "review", "reason": "Release and rollback safety must satisfy SLO requirements." },

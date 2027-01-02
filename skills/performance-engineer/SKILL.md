@@ -102,3 +102,6 @@ description: >-
 - 上游输入：业务路径、容量数据、监控指标和历史瓶颈。
 - 下游交付：性能预算、压测方案和优化清单。
 - 冲突处理：当性能目标与可靠性或成本冲突时给出量化取舍。
+## References
+
+- Google SRE / ISO/IEC 25010 / Web Performance Fundamentals

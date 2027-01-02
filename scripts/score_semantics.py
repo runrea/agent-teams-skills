@@ -210,10 +210,6 @@ def load_json(path: Path) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def graph_terms(root: Path) -> dict[str, list[str]]:
-    return {}
-
-
 def standard_terms(root: Path) -> tuple[dict[str, list[str]], list[dict[str, str]]]:
     standards = load_json(root / "schemas" / "industry-standards.json")
     if not standards:
@@ -266,14 +262,13 @@ def main() -> int:
     parser.add_argument("--json", action="store_true", help="Output JSON")
     args = parser.parse_args()
 
-    graph = graph_terms(args.root)
     standards, standard_metadata = standard_terms(args.root)
     results = []
     for path in sorted((args.root / "skills").glob("*/SKILL.md")):
         if path.parent.name == "_template":
             continue
         skill_id = path.parent.name
-        dynamic_terms = graph.get(skill_id, [])
+        dynamic_terms = []
         score, findings = score_semantics(skill_id, path.read_text(encoding="utf-8"), dynamic_terms)
         applicable_sources = sorted({item["source"] for item in standard_metadata if item["skill"] == skill_id})
         results.append({"id": skill_id, "score": score, "findings": findings, "standards": applicable_sources})

@@ -1,0 +1,223 @@
+{
+  "intent_terms": {
+    "requirements": [
+      "requirement",
+      "goal",
+      "scope",
+      "acceptance criterion",
+      "需求",
+      "目标",
+      "范围",
+      "验收"
+    ],
+    "architecture": [
+      "architecture",
+      "tradeoff",
+      "架构",
+      "取舍"
+    ],
+    "backend": [
+      "backend",
+      "domain",
+      "integration",
+      "transaction",
+      "service",
+      "后端",
+      "领域",
+      "集成",
+      "事务",
+      "服务"
+    ],
+    "backend-api": [
+      "api",
+      "接口"
+    ],
+    "backend-data": [
+      "data access",
+      "repository",
+      "数据访问",
+      "仓储",
+      "存储"
+    ],
+    "frontend-user": [
+      "frontend",
+      "interface",
+      "ui",
+      "ux",
+      "page",
+      "component",
+      "用户端",
+      "界面",
+      "页面",
+      "组件",
+      "用户体验"
+    ],
+    "frontend-admin": [
+      "admin console",
+      "管理端",
+      "后台",
+      "管理系统"
+    ],
+    "security": [
+      "security",
+      "permission",
+      "authorization",
+      "authentication",
+      "threat",
+      "compliance",
+      "安全",
+      "权限",
+      "授权",
+      "认证",
+      "威胁",
+      "合规"
+    ],
+    "performance": [
+      "performance",
+      "load test",
+      "latency",
+      "throughput",
+      "capacity",
+      "bottleneck",
+      "性能",
+      "压测",
+      "延迟",
+      "吞吐",
+      "容量",
+      "瓶颈"
+    ],
+    "reliability": [
+      "reliability",
+      "slo",
+      "failure",
+      "degradation",
+      "recovery",
+      "availability",
+      "可靠性",
+      "故障",
+      "降级",
+      "恢复",
+      "可用性"
+    ],
+    "testing": [
+      "test",
+      "testing",
+      "regression",
+      "coverage",
+      "验证",
+      "测试",
+      "回归",
+      "覆盖率"
+    ],
+    "operations": [
+      "release",
+      "pipeline",
+      "rollback",
+      "environment",
+      "deployment",
+      "部署",
+      "发布",
+      "流水线",
+      "回滚",
+      "环境"
+    ],
+    "documentation": [
+      "documentation",
+      "adr",
+      "runbook",
+      "文档",
+      "决策记录",
+      "运行手册"
+    ]
+  },
+  "skill_intents": {
+    "requirements-analyst": [
+      "requirements"
+    ],
+    "chief-architect": [
+      "architecture"
+    ],
+    "system-architect": [
+      "architecture"
+    ],
+    "data-architect": [
+      "architecture",
+      "backend"
+    ],
+    "backend-api-engineer": [
+      "backend-api"
+    ],
+    "backend-domain-engineer": [
+      "backend"
+    ],
+    "backend-data-access-engineer": [
+      "backend-data"
+    ],
+    "backend-integration-engineer": [
+      "backend",
+      "reliability"
+    ],
+    "backend-concurrency-engineer": [
+      "backend",
+      "performance"
+    ],
+    "frontend-user-designer": [
+      "frontend-user"
+    ],
+    "frontend-admin-designer": [
+      "frontend-admin",
+      "security"
+    ],
+    "frontend-user-developer": [
+      "frontend-user"
+    ],
+    "frontend-admin-developer": [
+      "frontend-admin",
+      "security"
+    ],
+    "security-architect": [
+      "security"
+    ],
+    "performance-engineer": [
+      "performance"
+    ],
+    "reliability-engineer": [
+      "operations",
+      "reliability"
+    ],
+    "devops-engineer": [
+      "operations",
+      "reliability"
+    ],
+    "test-architect": [
+      "testing"
+    ],
+    "code-reviewer": [
+      "architecture",
+      "testing"
+    ],
+    "documentation-engineer": [
+      "documentation"
+    ]
+  },
+  "incompatible_intents": {
+    "frontend-user-designer": "frontend-admin",
+    "frontend-user-developer": "frontend-admin",
+    "frontend-admin-designer": "frontend-user",
+    "frontend-admin-developer": "frontend-user"
+  },
+  "query_aliases": {
+    "接口": " api ",
+    "高并发": " concurrency ",
+    "并发": " concurrency ",
+    "压测": " load-test performance ",
+    "权限": " authorization ",
+    "管理系统": " admin-console ",
+    "后台": " admin-console ",
+    "批量": " batch ",
+    "审批": " workflow ",
+    "流程": " workflow ",
+    "订单": " order transaction ",
+    "安全": " security "
+  }
+}

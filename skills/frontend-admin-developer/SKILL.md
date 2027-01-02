@@ -97,3 +97,8 @@ description: >-
 - 下游交付：后台页面、工作流实现和权限测试。
 - 冲突处理：当权限展示与后端授权不一致时升级安全架构师。
 
+## References
+
+- React Documentation（组件、状态、Hooks、性能优化与测试规范）
+- Next.js Documentation（App Router、数据获取、缓存、服务端渲染与部署规范）
+- WCAG / RBAC / ABAC / ISO 27001 / OpenAPI / Google API Design Guide

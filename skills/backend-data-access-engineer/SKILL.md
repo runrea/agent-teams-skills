@@ -94,3 +94,8 @@ description: >-
 - 上游输入：领域模型、查询路径、数据规模和约束。
 - 下游交付：数据访问层、迁移脚本和性能证据。
 - 冲突处理：当一致性与性能冲突时给出事务和索引策略。
+## References
+
+- GoFrame Development Guide（数据库 ORM、DAO、事务、模型与查询规范）
+- Go Code Review Comments / Effective Go / Go Style Guide
+- DAMA-DMBOK
