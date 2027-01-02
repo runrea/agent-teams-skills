@@ -12,10 +12,8 @@
     },
     {
       "id": "backend-data-access-engineer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 7/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "backend-domain-engineer",
@@ -24,10 +22,8 @@
     },
     {
       "id": "backend-integration-engineer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 5/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "chief-architect",
@@ -41,10 +37,8 @@
     },
     {
       "id": "data-architect",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 4/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "devops-engineer",
@@ -58,24 +52,18 @@
     },
     {
       "id": "frontend-admin-designer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 0/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "frontend-admin-developer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 6/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "frontend-user-designer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 6/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "frontend-user-developer",
@@ -99,24 +87,18 @@
     },
     {
       "id": "reliability-engineer",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 5/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "requirements-analyst",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 7/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "security-architect",
-      "score": 98,
-      "findings": [
-        "limited evidence language: 5/8"
-      ]
+      "score": 100,
+      "findings": []
     },
     {
       "id": "solution-researcher",
